@@ -59,7 +59,6 @@ img {
 
 .nav {
   margin-top: 4rem;
-  display: flex;
   flex-direction: column;
   justify-content: center;
   gap: 1.5em;
@@ -114,7 +113,6 @@ img {
 
   .nav {
     margin-top: 0;
-    display: block;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -392,16 +390,4 @@ img {
   .utility__footer__div {
     width: 45%;
   }
-
-  /* .getting__around {
-    width: 25%;
-  }
-
-  .other__things {
-    width: 25%;
-  }
-
-  .and__more {
-    width: 25%;
-  } */
 }
