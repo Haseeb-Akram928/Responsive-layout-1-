@@ -46,6 +46,8 @@ img {
 }
 
 .menu__toggle {
+  /* Before the menu in the HTML for the Tab order, but shown on its right */
+  order: 1;
   display: block;
   padding: 0;
   border: none;
