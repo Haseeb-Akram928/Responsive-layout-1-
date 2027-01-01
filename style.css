@@ -89,12 +89,12 @@ img {
   text-transform: uppercase;
 }
 
-.sinup__btn {
+.signup__btn {
   margin-bottom: 0.5em;
 }
 
-.sinup__btn:hover,
-.sinup__btn:focus,
+.signup__btn:hover,
+.signup__btn:focus,
 .hero__link:hover,
 .hero__link:focus {
   opacity: 0.8;
@@ -124,7 +124,7 @@ img {
     align-items: center;
   }
 
-  .sinup__btn {
+  .signup__btn {
     color: #fff;
     background: #a59678;
     border-radius: 100px;
@@ -222,7 +222,7 @@ img {
 }
 
 .text__secondary {
-  font-family: "Monsterrat", sans-serif;
+  font-family: "Montserrat", sans-serif;
   font-size: 1.125rem;
   color: #6f737f;
 }
